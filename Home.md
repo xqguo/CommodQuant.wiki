@@ -5,9 +5,7 @@ Project outline
 
 The primary objective of this project is to provide an open-source reference for quantitative functions related to commodities. It includes a commodity pricing library [CommodQuant](https://github.com/xqguo/CommodQuant), with its azure DevOps pipeline [project](https://dev.azure.com/guoxiaoq/CommodQuant)
 
-![](taiji.jpg)
-
-This project uses FsLab template to document various topics related to quantitative finance with a focus on commodities markets.
+I use FsLab template to document various topics related to quantitative finance with a focus on commodities markets.
 
 FsLab scripts
 -----------------
@@ -24,8 +22,8 @@ Programming setup
   * [Azure notebook](https://notebooks.azure.com)
   * Install .net core SDK and a IDE or editor
     * VS Community for ease of use and windows environment
-    * or Install VSCode for cross platform
-    * Vim + VimSharp plugin for cross platform use minimal resources
+    * or Install VSCode for cross-platform
+    * Vim + VimSharp plugin for cross-platform use minimal resources
 * Contribute to open source project
   * Here is the [documentation](https://docs.microsoft.com/en-us/azure/devops/pipelines/?view=azure-devops) to azure devops pipeline  
   * here is the [azure pipeline yaml source code](https://github.com/microsoft/azure-pipelines-yaml/)
