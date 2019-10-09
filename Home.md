@@ -3,11 +3,11 @@ Welcome to the CommodQuant wiki!
 Project outline
 ========================
 
-The primary objective of the CommodQuant lib is to provide an open-source reference for quantitative functions related to commodities. 
+The primary objective of this project is to provide an open-source reference for quantitative functions related to commodities. It includes a commodity pricing library [CommodQuant](https://github.com/xqguo/CommodQuant), with its azure DevOps pipeline [project](https://dev.azure.com/guoxiaoq/CommodQuant)
 
 ![](taiji.jpg)
 
-This project use FsLab template to document various topics related to quantitative finance with a focus on commodities markets.
+This project uses FsLab template to document various topics related to quantitative finance with a focus on commodities markets.
 
 FsLab scripts
 -----------------
@@ -27,7 +27,6 @@ Programming setup
     * or Install VSCode for cross platform
     * Vim + VimSharp plugin for cross platform use minimal resources
 * Contribute to open source project
-  * a commodity pricing library [CommodQuant](https://github.com/xqguo/CommodQuant), with its azure devops pipeline [project](https://dev.azure.com/guoxiaoq/CommodQuant)
   * Here is the [documentation](https://docs.microsoft.com/en-us/azure/devops/pipelines/?view=azure-devops) to azure devops pipeline  
   * here is the [azure pipeline yaml source code](https://github.com/microsoft/azure-pipelines-yaml/)
 
@@ -42,7 +41,7 @@ Understand the markets
   * [Brent Futures Option](https://www.theice.com/products/218/Brent-Crude-American-style-Option) is the option on the brent future.  
 * LME
 * Fed
-  * The Fed publish selected rates, including the fed funds rate [here](https://www.federalreserve.gov/releases/h15/)
+  * The Fed publishes selected rates, including the fed funds rate [here](https://www.federalreserve.gov/releases/h15/)
 
 Understand the Quantitative finance
 ------------------
