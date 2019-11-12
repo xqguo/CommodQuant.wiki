@@ -5,21 +5,16 @@ Project outline
 
 The primary objective of this project is to provide an open-source reference for quantitative functions related to commodities. It includes a commodity pricing library [CommodQuant](https://github.com/xqguo/CommodQuant), with its azure DevOps pipeline [project](https://dev.azure.com/guoxiaoq/CommodQuant)
 
-I use FsLab template to document various topics related to quantitative finance with a focus on commodities markets.
-
-FsLab scripts
------------------
-
-* [Index](https://xqguo.github.io/src/output/)
 
 Programming setup
 ----------
+* [CheatSheet](https://github.com/xqguo/CommodQuant/blob/master/Guide/src/CheatSheet.md) for some usage reference cmds.
 
-* Learn FSharp basics.
+* Learn FSharp basics with free online resources.
   * [F# for fun and profit](https://fsharpforfunandprofit.com): a very good site to learn F#.
+  * [My Azure notebook guide](https://github.com/xqguo/CommodQuant/blob/master/Guide/src/aznotebook.md)
 
-* Get a free environment
-  * [Azure notebook](https://notebooks.azure.com)
+* Get your own dev environment
   * Install .net core SDK and a IDE or editor
     * VS Community for ease of use and windows environment
     * or Install VSCode for cross-platform
